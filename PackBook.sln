@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PackBook", "PackBook\PackBook.vcxproj", "{C2BCEB11-3649-4062-95F0-AF2AF5AE907C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		DebugU|Win32 = DebugU|Win32
+		Release|Win32 = Release|Win32
+		ReleaseU|Win32 = ReleaseU|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C2BCEB11-3649-4062-95F0-AF2AF5AE907C}.Debug|Win32.ActiveCfg = Debug|Win32
+		{C2BCEB11-3649-4062-95F0-AF2AF5AE907C}.Debug|Win32.Build.0 = Debug|Win32
+		{C2BCEB11-3649-4062-95F0-AF2AF5AE907C}.DebugU|Win32.ActiveCfg = Debug|Win32
+		{C2BCEB11-3649-4062-95F0-AF2AF5AE907C}.DebugU|Win32.Build.0 = Debug|Win32
+		{C2BCEB11-3649-4062-95F0-AF2AF5AE907C}.Release|Win32.ActiveCfg = Release|Win32
+		{C2BCEB11-3649-4062-95F0-AF2AF5AE907C}.Release|Win32.Build.0 = Release|Win32
+		{C2BCEB11-3649-4062-95F0-AF2AF5AE907C}.ReleaseU|Win32.ActiveCfg = Release|Win32
+		{C2BCEB11-3649-4062-95F0-AF2AF5AE907C}.ReleaseU|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {28A35124-F961-4FCA-8970-0D16788B2CA2}
+	EndGlobalSection
+EndGlobal

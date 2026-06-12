@@ -1,0 +1,209 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Template|Win32">
+      <Configuration>Template</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{C2BCEB11-3649-4062-95F0-AF2AF5AE907C}</ProjectGuid>
+    <RootNamespace>PackBook</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Static</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Static</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Template|Win32'">
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.40219.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(Configuration)\</IntDir>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</LinkIncremental>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(Configuration)\</IntDir>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LibraryPath>$(SolutionDir)zip30\windll\visualc\Release\libs;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LibraryPath>$(SolutionDir)zip30\windll\visualc\Debug\libs;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>false</ValidateAllParameters>
+    </Midl>
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0411</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+      <AdditionalDependencies>zip32z64.lib</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>false</ValidateAllParameters>
+    </Midl>
+    <ClCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0411</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <TargetMachine>MachineX86</TargetMachine>
+      <AdditionalDependencies>zip32z64.lib</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\7zip\CPP\7zip\Common\FileStreams.cpp" />
+    <ClCompile Include="..\7zip\CPP\7zip\Common\UniqBlocks.cpp" />
+    <ClCompile Include="..\7zip\CPP\Common\IntToString.cpp" />
+    <ClCompile Include="..\7zip\CPP\Common\MyString.cpp" />
+    <ClCompile Include="..\7zip\CPP\Common\MyVector.cpp" />
+    <ClCompile Include="..\7zip\CPP\Common\NewHandler.cpp" />
+    <ClCompile Include="..\7zip\CPP\Common\StringConvert.cpp" />
+    <ClCompile Include="..\7zip\CPP\Common\Wildcard.cpp" />
+    <ClCompile Include="..\7zip\CPP\Windows\DLL.cpp" />
+    <ClCompile Include="..\7zip\CPP\Windows\FileDir.cpp" />
+    <ClCompile Include="..\7zip\CPP\Windows\FileFind.cpp" />
+    <ClCompile Include="..\7zip\CPP\Windows\FileIO.cpp" />
+    <ClCompile Include="..\7zip\CPP\Windows\FileName.cpp" />
+    <ClCompile Include="..\7zip\CPP\Windows\PropVariant.cpp" />
+    <ClCompile Include="..\7zip\CPP\Windows\PropVariantConv.cpp" />
+    <ClCompile Include="..\7zip\CPP\Windows\TimeUtils.cpp" />
+    <ClCompile Include="CArchive7Zip.cpp" />
+    <ClCompile Include="CMyArchive.cpp" />
+    <ClCompile Include="GetLastErrorToString.cpp" />
+    <ClCompile Include="InfoProgressCtrl.cpp" />
+    <ClCompile Include="PackBook.cpp" />
+    <ClCompile Include="PackBookDlg.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\7zip\CPP\7zip\Common\FileStreams.h" />
+    <ClInclude Include="..\7zip\CPP\7zip\IDecl.h" />
+    <ClInclude Include="..\7zip\CPP\7zip\IPassword.h" />
+    <ClInclude Include="..\7zip\CPP\7zip\IProgress.h" />
+    <ClInclude Include="..\7zip\CPP\7zip\PropID.h" />
+    <ClInclude Include="..\7zip\CPP\Common\Common.h" />
+    <ClInclude Include="..\7zip\CPP\Common\Defs.h" />
+    <ClInclude Include="..\7zip\CPP\Common\IntToString.h" />
+    <ClInclude Include="..\7zip\CPP\Common\MyBuffer.h" />
+    <ClInclude Include="..\7zip\CPP\Common\MyCom.h" />
+    <ClInclude Include="..\7zip\CPP\Common\MyInitGuid.h" />
+    <ClInclude Include="..\7zip\CPP\Common\MyLinux.h" />
+    <ClInclude Include="..\7zip\CPP\Common\MyTypes.h" />
+    <ClInclude Include="..\7zip\CPP\Common\MyVector.h" />
+    <ClInclude Include="..\7zip\CPP\Common\MyWindows.h" />
+    <ClInclude Include="..\7zip\CPP\Common\NewHandler.h" />
+    <ClInclude Include="..\7zip\CPP\Common\StringConvert.h" />
+    <ClInclude Include="..\7zip\CPP\Common\Wildcard.h" />
+    <ClInclude Include="..\7zip\CPP\Windows\Defs.h" />
+    <ClInclude Include="..\7zip\CPP\Windows\DLL.h" />
+    <ClInclude Include="..\7zip\CPP\Windows\FileDir.h" />
+    <ClInclude Include="..\7zip\CPP\Windows\FileFind.h" />
+    <ClInclude Include="..\7zip\CPP\Windows\FileIO.h" />
+    <ClInclude Include="..\7zip\CPP\Windows\FileName.h" />
+    <ClInclude Include="..\7zip\CPP\Windows\NtCheck.h" />
+    <ClInclude Include="..\7zip\CPP\Windows\PropVariant.h" />
+    <ClInclude Include="..\7zip\CPP\Windows\PropVariantConv.h" />
+    <ClInclude Include="..\7zip\CPP\Windows\TimeUtils.h" />
+    <ClInclude Include="..\7zip\C\7zTypes.h" />
+    <ClInclude Include="..\7zip\C\7zVersion.h" />
+    <ClInclude Include="..\7zip\C\7zWindows.h" />
+    <ClInclude Include="..\7zip\C\Compiler.h" />
+    <ClInclude Include="..\7zip\C\CpuArch.h" />
+    <ClInclude Include="CArchive7Zip.h" />
+    <ClInclude Include="CMyArchive.h" />
+    <ClInclude Include="GetLastErrorToString.h" />
+    <ClInclude Include="InfoProgressCtrl.h" />
+    <ClInclude Include="MultiThread.h" />
+    <ClInclude Include="PackBook.h" />
+    <ClInclude Include="PackBookDlg.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="RPTT.h" />
+    <ClInclude Include="stdafx.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\PackBook.ico" />
+    <None Include="res\PackBook.rc2" />
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="PackBook.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="PackBook.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

@@ -1,0 +1,251 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ソース ファイル">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="ヘッダー ファイル">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="リソース ファイル">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="7Zip">
+      <UniqueIdentifier>{9de053eb-b6d4-4007-b977-bc99e89da4b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="7Zip\7Zip">
+      <UniqueIdentifier>{a5864299-455c-4856-8d37-155686592aa9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="7Zip\C">
+      <UniqueIdentifier>{c380177d-5573-4358-8334-ee86544079d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="7Zip\Common">
+      <UniqueIdentifier>{5782a930-e9dc-421c-bcee-e68a85a32f6c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="7Zip\Windows">
+      <UniqueIdentifier>{99c470f1-5f4c-4416-b919-44c17c90f6d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="7Zip\7ZipCommon">
+      <UniqueIdentifier>{457c95c3-dc5d-498f-ae7b-20488cb2222f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="PackBook.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="PackBookDlg.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="GetLastErrorToString.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="CArchive7Zip.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\7zip\Common\FileStreams.cpp">
+      <Filter>7Zip\7ZipCommon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\7zip\Common\UniqBlocks.cpp">
+      <Filter>7Zip\7ZipCommon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\Common\StringConvert.cpp">
+      <Filter>7Zip\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\Common\Wildcard.cpp">
+      <Filter>7Zip\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\Common\IntToString.cpp">
+      <Filter>7Zip\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\Common\MyString.cpp">
+      <Filter>7Zip\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\Common\MyVector.cpp">
+      <Filter>7Zip\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\Common\NewHandler.cpp">
+      <Filter>7Zip\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\Windows\TimeUtils.cpp">
+      <Filter>7Zip\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\Windows\DLL.cpp">
+      <Filter>7Zip\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\Windows\FileDir.cpp">
+      <Filter>7Zip\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\Windows\FileFind.cpp">
+      <Filter>7Zip\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\Windows\FileIO.cpp">
+      <Filter>7Zip\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\Windows\FileName.cpp">
+      <Filter>7Zip\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\Windows\PropVariant.cpp">
+      <Filter>7Zip\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\7zip\CPP\Windows\PropVariantConv.cpp">
+      <Filter>7Zip\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="CMyArchive.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="InfoProgressCtrl.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="PackBook.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="PackBookDlg.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="GetLastErrorToString.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="CArchive7Zip.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\7zip\Common\FileStreams.h">
+      <Filter>7Zip\7ZipCommon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Common\StringConvert.h">
+      <Filter>7Zip\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Common\Wildcard.h">
+      <Filter>7Zip\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Common\Common.h">
+      <Filter>7Zip\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Common\Defs.h">
+      <Filter>7Zip\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Common\IntToString.h">
+      <Filter>7Zip\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Common\MyBuffer.h">
+      <Filter>7Zip\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Common\MyCom.h">
+      <Filter>7Zip\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Common\MyInitGuid.h">
+      <Filter>7Zip\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Common\MyLinux.h">
+      <Filter>7Zip\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Common\MyTypes.h">
+      <Filter>7Zip\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Common\MyVector.h">
+      <Filter>7Zip\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Common\MyWindows.h">
+      <Filter>7Zip\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Common\NewHandler.h">
+      <Filter>7Zip\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Windows\TimeUtils.h">
+      <Filter>7Zip\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Windows\Defs.h">
+      <Filter>7Zip\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Windows\DLL.h">
+      <Filter>7Zip\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Windows\FileDir.h">
+      <Filter>7Zip\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Windows\FileFind.h">
+      <Filter>7Zip\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Windows\FileIO.h">
+      <Filter>7Zip\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Windows\FileName.h">
+      <Filter>7Zip\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Windows\NtCheck.h">
+      <Filter>7Zip\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Windows\PropVariant.h">
+      <Filter>7Zip\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\Windows\PropVariantConv.h">
+      <Filter>7Zip\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\7zip\PropID.h">
+      <Filter>7Zip\7Zip</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\7zip\IDecl.h">
+      <Filter>7Zip\7Zip</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\7zip\IPassword.h">
+      <Filter>7Zip\7Zip</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\CPP\7zip\IProgress.h">
+      <Filter>7Zip\7Zip</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\C\Compiler.h">
+      <Filter>7Zip\C</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\C\CpuArch.h">
+      <Filter>7Zip\C</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\C\7zTypes.h">
+      <Filter>7Zip\C</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\C\7zVersion.h">
+      <Filter>7Zip\C</Filter>
+    </ClInclude>
+    <ClInclude Include="..\7zip\C\7zWindows.h">
+      <Filter>7Zip\C</Filter>
+    </ClInclude>
+    <ClInclude Include="CMyArchive.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="RPTT.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="InfoProgressCtrl.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="MultiThread.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\PackBook.ico">
+      <Filter>リソース ファイル</Filter>
+    </None>
+    <None Include="res\PackBook.rc2">
+      <Filter>リソース ファイル</Filter>
+    </None>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="PackBook.rc">
+      <Filter>リソース ファイル</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>
